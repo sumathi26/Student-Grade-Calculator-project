@@ -1,0 +1,29 @@
+Test Case 1:
+Name: Priya
+Marks: 85
+Expected Grade: B
+
+Test Case 2:
+Name: Rahul
+Marks: 95
+Expected Grade: A
+
+Test Case 3:
+Name: Sneha
+Marks: 50
+Expected Grade: F
+
+Test Case 4:
+Name: Amit
+Marks: 70
+Expected Grade: C
+
+Test Case 5:
+Name: Invalid
+Marks: 120
+Expected: Ask again
+
+Test Case 6:
+Name: Invalid
+Marks: -5
+Expected: Ask again
